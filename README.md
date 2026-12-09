@@ -16,9 +16,9 @@ Diffusion models
   [graphrag-toolkit](https://github.com/awslabs/graphrag-toolkit)
 
 ## Starred Repositories
+- Starred [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) on 2026-12-09
+- Starred [zzet/gortex](https://github.com/zzet/gortex) on 2026-12-09
 - Starred [anthropics/skills](https://github.com/anthropics/skills) on 2026-12-04
 - Starred [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) on 2026-12-03
 - Starred [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) on 2026-12-02
-- Starred [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) on 2026-11-27
-- Starred [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) on 2026-11-24
 
