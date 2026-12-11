@@ -16,9 +16,9 @@ Diffusion models
   [graphrag-toolkit](https://github.com/awslabs/graphrag-toolkit)
 
 ## Starred Repositories
+- Starred [google/artemis](https://github.com/google/artemis) on 2026-12-11
+- Starred [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) on 2026-12-10
 - Starred [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) on 2026-12-09
 - Starred [zzet/gortex](https://github.com/zzet/gortex) on 2026-12-09
 - Starred [anthropics/skills](https://github.com/anthropics/skills) on 2026-12-04
-- Starred [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) on 2026-12-03
-- Starred [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) on 2026-12-02
 
