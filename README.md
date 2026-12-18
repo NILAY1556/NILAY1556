@@ -16,9 +16,9 @@ Diffusion models
   [graphrag-toolkit](https://github.com/awslabs/graphrag-toolkit)
 
 ## Starred Repositories
+- Starred [bigai-nlco/Doppio](https://github.com/bigai-nlco/Doppio) on 2026-12-17
 - Starred [Eynnzerr/TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner) on 2026-12-13
 - Starred [google/artemis](https://github.com/google/artemis) on 2026-12-11
 - Starred [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) on 2026-12-10
 - Starred [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) on 2026-12-09
-- Starred [zzet/gortex](https://github.com/zzet/gortex) on 2026-12-09
 
