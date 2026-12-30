@@ -16,9 +16,9 @@ Diffusion models
   [graphrag-toolkit](https://github.com/awslabs/graphrag-toolkit)
 
 ## Starred Repositories
+- Starred [easelabs-in/bouncer](https://github.com/easelabs-in/bouncer) on 2026-12-29
 - Starred [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) on 2026-12-28
 - Starred [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) on 2026-12-27
 - Starred [zerodha/kite-cli](https://github.com/zerodha/kite-cli) on 2026-12-26
 - Starred [sai2fast/zword](https://github.com/sai2fast/zword) on 2026-12-23
-- Starred [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) on 2026-12-21
 
